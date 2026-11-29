@@ -26,13 +26,13 @@ Não precisa instalar nada.
 
 1. Baixe ou clone este repositório:
    ```bash
-   git clone https://github.com/aikzinho/conversor-de-moedas.git
+   git clone https://github.com/Tony-Helder/conversor-de-moedas.git
    ```
 2. Dê dois cliques no arquivo `index.html`. Tudo está dentro dele, então ele funciona sozinho.
 3. Pronto! A página abre no navegador. É preciso estar conectado à internet para buscar as cotações.
 
 Você também pode acessar a versão online pelo GitHub Pages:
-👉 `https://aikzinho.github.io/conversor-de-moedas/`
+👉 `https://Tony-Helder.github.io/conversor-de-moedas/`
 
 ## 📁 Estrutura do projeto
 
@@ -63,4 +63,4 @@ Resposta:
 
 ## 👤 Autor
 
-Feito por **Tony** ([@aikzinho](https://github.com/aikzinho)) como projeto de estudo.
+Feito por **Tony** ([@Tony-Helder](https://github.com/Tony-Helder)) como projeto de estudo.
