@@ -26,7 +26,7 @@ Não precisa instalar nada.
 
 1. Baixe ou clone este repositório:
    ```bash
-   git clone https://github.com/Tony-Helder/conversor-de-moedas.git
+   git clone https://github.com/tony-helder/conversor-de-moedas.git
    ```
 2. Dê dois cliques no arquivo `index.html`. Tudo está dentro dele, então ele funciona sozinho.
 3. Pronto! A página abre no navegador. É preciso estar conectado à internet para buscar as cotações.
